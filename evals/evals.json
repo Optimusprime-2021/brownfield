@@ -1,0 +1,23 @@
+{
+  "skill_name": "bmad-brownfield-discovery",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just inherited a Spring Boot microservices project from another team. There's no documentation at all. Can you help me understand what this codebase does and document the architecture?",
+      "expected_output": "Should trigger the full 5-phase BMAD brownfield discovery pipeline, starting with Analyst codebase scanning",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "We have a legacy Node.js monolith that we need to break into microservices. Before we start, I need a complete picture of what exists. The repo is at /home/user/legacy-app.",
+      "expected_output": "Should trigger brownfield discovery focused on module boundaries and decomposition opportunities",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I'm onboarding to a new team next week and they gave me access to their Python FastAPI repo. Can you create architecture docs, an onboarding guide, and a CLAUDE.md so I can get productive fast?",
+      "expected_output": "Should trigger discovery pipeline with emphasis on Phase 5 (Dev onboarding guide + CLAUDE.md)",
+      "files": []
+    }
+  ]
+}
